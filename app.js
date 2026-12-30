@@ -492,4 +492,4 @@ placeLamps(null);time('day',true);r.setSize(innerWidth,innerHeight);
 {const s=aim(V(-112,-170,2.6),V(8,14,13));cam.position.copy(s.p);cam.quaternion.copy(s.q);setLens(free())}
 r.compile(scene,cam);
 window.barchan={sharp,walk,get lake(){return lake},ROOMS,PLAN,cam,D,match,pose,setLens,raise,parts,homes,south,north,scene,r,V,place,get state(){return{...state,pano:ball.material.opacity,lift,lifted,looking,under,moving:!!run}},redraw(){dirty=2},info:r.info};
-if(still||location.hash)route();else{body.dataset.view='whole';state=parse();draw();words();$('#back').hidden=true;await Promise.race([area,new Promise(d=>setTimeout(d,6000))]);const to=outside();if(await fly(to,free(),7000)){settle(to,34,120);pins()}}
+if(still||location.hash)route();else{body.dataset.view='whole';state=parse();draw();words();$('#back').hidden=true;await Promise.race([area,new Promise(d=>setTimeout(d,6000))]);const to=outside();if(!turn&&await fly(to,free(),7000)){settle(to,34,120);pins()}}
